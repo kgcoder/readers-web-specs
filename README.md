@@ -53,7 +53,7 @@ A version of CDOC embedded inside existing HTML pages. Useful when website provi
 A container type that can reference the main document (HDOC, CDOC, or a regular web page with parsing rules), and use visible connections to connect it to any number of other documents.
 
 ### **Embedded CONDOC**
-A version of CDOC embedded inside existing HTML pages. Allows you to view the CONDOC in a browser extension.
+A version of CONDOC embedded inside existing HTML pages. Allows you to view the CONDOC in a browser extension.
 
 ### ***Static comments*** - A JSON array used in the Comments section of an HDOC 
 HDOCs can include comments stored as a JSON array (inspired by the WordPress comments format, but with small modifications like visible connections to the host page and multiple ID types).
