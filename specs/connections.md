@@ -30,7 +30,14 @@ Represents a document that this document connects to.
 | Attribute | Required | Description                                                                                              |
 | --------- | -------- | -------------------------------------------------------------------------------------------------------- |
 | `url`     | Yes      | URL of the connected document.                                                                           |
-| `title`   | No       | Title of the connected document (informational only).                                                    |
+| `title`   | No       | Title of the connected document (informational only). See below.                                         |
+
+The `title` attribute is the linking author's label for the connected document. It may differ from the connected document's own `<title>`. Clients use it:
+
+* as the label for the connection (for example in a list of connections or on a floating link) when the connected document has not been fetched yet;
+* in place of the connected document's own title when that document can't be fetched or has no title.
+
+Once the connected document is loaded, clients MAY show its own `<title>` instead.
 
 ---
 

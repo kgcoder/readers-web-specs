@@ -50,7 +50,15 @@ Only `<main>` is required.
 ## 2.1 `<title>` (optional)
 
 A human-readable title describing the CONDOC in plain text. HTML is not allowed.
-This title is for display only and does not affect functionality. 
+This title does not affect functionality.
+
+A CONDOC has no visible content of its own, so its title is never rendered as part of a page. Clients use it to identify the CONDOC in browser UI: the tab or window title, history, bookmarks, link previews, and similar places. The title shown on the page is always the one that belongs to the `<main>` document.
+
+When a client shows a CONDOC, it SHOULD choose the tab/window title as follows:
+
+1. the CONDOC's `<title>`, if present;
+2. otherwise, the title of the `<main>` document (from its metadata, or extracted using parsing rules for HTML documents);
+3. otherwise, the URL of the `<main>` document.
 
 Example:
 

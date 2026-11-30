@@ -58,6 +58,16 @@ Example:
 * `<title>` is optional but recommended.
 * Additional metadata fields may be defined in future versions of the spec (e.g., authorship, timestamps, tags).
 
+### 1.0 `<title>`
+
+Contains the document's title in plain text. HTML is not allowed.
+
+Client software uses it to identify the document outside its content: in the browser tab or window title, history, bookmarks, link previews, and similar UI. Clients MUST NOT render it as part of the collage.
+
+A title visible on the collage itself, if the author wants one, is ordinary SVG content (for example a `<text>` element) and may differ from the metadata `<title>`. This is the same split as HDOC's metadata `<title>` versus its visible `<header>`.
+
+If `<title>` is absent, clients SHOULD fall back to the document's URL.
+
 ### 1.1 `<republishing-policy>` (optional)
 
 Declares the author's policy regarding republishing this document. Has the same semantics as in HDOC (see HDOC specification, section 3.2).
